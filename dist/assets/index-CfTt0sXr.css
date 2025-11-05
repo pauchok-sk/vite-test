@@ -1,0 +1,8 @@
+.block {
+  color: white;
+}
+.block__main {
+  width: 30px;
+  height: 30px;
+  background-color: red;
+}
